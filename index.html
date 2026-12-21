@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灰咲れいん 制作のご依頼</title>
+<meta name="description" content="灰咲れいん（@RebloomAsh）の歌ってみたMIX・MV・インスト制作の受付ページです。作品例、料金、ご依頼の流れをまとめています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{ /* Xで使っている料金表と同じ世界。焦げ茶の暗がりに明朝の白い大見出し、金の罫線、生成りの料金札。暗い1テーマで通す */
+color-scheme:dark;
+--bg:#12100d;--panel:rgba(12,10,8,.55);--ink:#f4eedf;--sub:#b8ab93;--line:#3a3025;--line2:#5a4b37;
+--gold:#c9a86a;--gold-hi:#ead9ae;--gold-lo:#a28247;--paper:#f4eedf;--paper-ink:#18130e;
+--disp:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;
+--body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;
+--num:"Playfair Display","Shippori Mincho B1",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;color:var(--ink);font:16px/1.8 var(--body);overflow-x:clip;
+background:radial-gradient(900px 560px at 88% 4%,#3b2c1c 0%,transparent 62%),radial-gradient(760px 520px at -6% 30%,#2a2017 0%,transparent 60%),var(--bg);background-repeat:no-repeat}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+h1,h2,h3,p,ul,ol{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+
+.top{display:flex;align-items:center;gap:20px 36px;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand b{display:block;font:700 22px/1 var(--disp);letter-spacing:.14em}
+.brand span{display:block;font-size:10px;letter-spacing:.42em;color:var(--gold);margin-top:7px}
+.top nav{margin-left:auto;display:flex;gap:30px;font-size:14px;letter-spacing:.12em;color:var(--sub)}
+.top nav a{padding:6px 0;white-space:nowrap}
+.top nav a:hover{color:var(--gold-hi)}
+.dm{flex:none;font-size:14px;font-weight:700;letter-spacing:.1em;color:var(--gold-hi);border:1px solid var(--gold);padding:9px 20px;border-radius:2px}
+
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center;padding:64px 0 56px}
+.eyebrow{margin-bottom:22px;font-size:13px;letter-spacing:.5em;color:var(--gold)}
+h1{font:800 clamp(44px,6.4vw,74px)/1.12 var(--disp);letter-spacing:.02em}
+h1 span{display:block}
+h1 .rule{height:1px;width:78%;margin:22px 0 18px;background:linear-gradient(90deg,var(--gold-hi),var(--gold) 60%,transparent)}
+h1 .l2{font-size:clamp(32px,4.7vw,54px);letter-spacing:.2em}
+.tagline{margin-top:20px;font:500 17px/1.4 var(--disp);letter-spacing:.34em;color:var(--gold-hi)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+.card{background:var(--paper);color:var(--paper-ink);padding:22px 12px 20px;text-align:center;border-radius:3px;box-shadow:inset 0 0 0 1px #fff,inset 0 0 0 3px var(--paper),inset 0 0 0 4px #c9b58a,0 18px 40px rgba(0,0,0,.45)}
+.card small{display:block;font:700 15px/1 var(--body);letter-spacing:.22em}
+.card small::after{content:"";display:block;width:44px;height:1px;background:var(--gold-lo);margin:12px auto 6px}
+.card b{font:800 clamp(32px,5vw,58px)/1.05 var(--num);letter-spacing:-.01em;background:linear-gradient(transparent 78%,#d9c08a 78%,#d9c08a 94%,transparent 94%);padding:0 8px}
+.card b em,.bar b em{font:800 .42em/1 var(--disp);font-style:normal;margin-left:3px}
+.bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:8px 22px;margin-top:14px;padding:14px 20px;border-radius:3px;color:var(--paper-ink);
+background:linear-gradient(180deg,var(--gold-hi),#cdb07a 55%,#b9995d);box-shadow:inset 0 0 0 1px #f6ecd0,0 18px 40px rgba(0,0,0,.4)}
+.bar span{font:800 24px/1 var(--disp);letter-spacing:.14em}
+.bar i{align-self:stretch;width:1px;background:#8d7140}
+.bar b{font:800 34px/1 var(--num)}
+.bar b u,.row em u{font:700 .78em/1 var(--body);text-decoration:none;margin-right:3px}
+.bar small{font-size:13px;font-weight:700;letter-spacing:.08em}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:34px}
+.btn{display:inline-block;font:700 16px/1 var(--body);letter-spacing:.14em;padding:18px 30px;border-radius:2px;color:var(--paper-ink);background:linear-gradient(180deg,var(--gold-hi),#c9a86a);border:1px solid transparent}
+.btn.line{background:none;color:var(--gold-hi);border-color:var(--gold)}
+.more{font-size:14px;letter-spacing:.14em;color:var(--sub);border-bottom:1px solid var(--line2);padding-bottom:4px}
+
+.stage{position:relative;padding:0 0 86px 40px}
+.stage .main{position:relative}
+.stage .main::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--gold);opacity:.75}
+.stage img{position:relative;width:100%;object-fit:cover}
+.stage .main img{aspect-ratio:4/5;object-position:26% 50%;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.stage .sub{position:absolute;left:-28px;bottom:0;width:62%;border:6px solid var(--paper);box-shadow:0 22px 44px rgba(0,0,0,.6)}
+.stage .sub img{aspect-ratio:2.1/1}
+.stage .cap{position:absolute;right:0;bottom:22px;font-size:12px;letter-spacing:.2em;color:var(--sub);text-align:right;line-height:1.9}
+.stage .cap b{display:block;font:500 15px/1.6 var(--disp);color:var(--gold-hi);letter-spacing:.24em}
+
+.incl{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;border:1px solid var(--line2);border-radius:3px;background:var(--panel)}
+.incl div{display:flex;align-items:center;gap:16px;padding:22px 24px;font:700 16px/1.4 var(--body);letter-spacing:.1em;white-space:nowrap}
+.incl div+div{border-left:1px solid var(--line)}
+.nb{display:inline-block}
+.incl svg{flex:none;width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round}
+
+.sec{padding:84px 0 0}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px;margin-bottom:34px}
+h2{font:800 40px/1.1 var(--disp);letter-spacing:.2em}
+.head span{font-size:12px;letter-spacing:.5em;color:var(--gold)}
+.head p{margin-left:auto;max-width:31em;font-size:14px;color:var(--sub);letter-spacing:.08em;text-wrap:pretty}
+h3{font:700 19px/1.4 var(--disp);letter-spacing:.12em}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
+.w img{width:100%;aspect-ratio:2.1/1;object-fit:cover;outline:1px solid var(--line2);outline-offset:5px}
+.w h3{margin-top:22px;font-size:22px;letter-spacing:.14em}
+.w:hover h3{color:var(--gold-hi)}
+.w p{margin-top:6px;font-size:13px;color:var(--sub);letter-spacing:.1em}
+.w p b{display:inline-block;margin-right:10px;padding:1px 8px;font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--gold-hi);border:1px solid var(--gold-lo);border-radius:2px}
+.inst{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 32px;align-items:center;margin-top:44px;padding:24px 28px;border:1px solid var(--line2);border-radius:3px;background:var(--panel)}
+.inst small{display:block;font-size:12px;letter-spacing:.4em;color:var(--gold);margin-bottom:6px}
+.inst p{margin-top:6px;font-size:14px;color:var(--sub)}
+.inst .play{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 20px;border:1px solid var(--gold-lo);border-radius:3px;color:var(--gold-hi);font-weight:700;letter-spacing:.12em;text-decoration:none}
+.inst .play:hover{background:#241c13}
+.inst .play svg{width:18px;height:18px;fill:currentColor}
+.note{margin-top:18px;max-width:56em;font-size:13px;color:var(--sub);text-wrap:pretty}
+
+.pg{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 28px;border-top:1px solid var(--line2);padding:26px 0}
+.pg:last-child{border-bottom:1px solid var(--line2)}
+.pg h3{font-size:26px;color:var(--gold-hi);letter-spacing:.16em}
+.pg h3 small{display:block;margin-top:4px;font:500 13px/1.5 var(--body);letter-spacing:.1em;color:var(--sub)}
+.pg .days{margin-top:12px;font-size:13px;color:var(--sub);letter-spacing:.06em}
+.row{display:grid;grid-template-columns:230px minmax(0,1fr) 220px;gap:4px 20px;align-items:baseline;padding:10px 0}
+.row+.row{border-top:1px solid var(--line)}
+.row b{font:700 19px/1.5 var(--disp);letter-spacing:.1em}
+.row span{font-size:14px;color:var(--sub)}
+.row em{font:800 30px/1.2 var(--num);font-style:normal;font-variant-numeric:tabular-nums;color:var(--gold-hi);white-space:nowrap;text-align:right}
+.row em i{font:700 .5em/1 var(--disp);font-style:normal;margin-left:3px}
+.tbd{display:inline-block;margin-right:10px;padding:2px 7px;font:700 11px/1.4 var(--body);letter-spacing:.1em;color:var(--sub);border:1px solid var(--line2);border-radius:2px;vertical-align:middle}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin-top:34px}
+.two h3,.mats h3{font-size:17px;color:var(--gold-hi)}
+.two ul,.mats ul{margin-top:8px;padding-left:1.2em;font-size:14.5px;color:var(--sub)}
+li::marker{color:var(--gold)}
+
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px 22px;counter-reset:s;list-style:none;padding:0}
+.steps li{border-top:1px solid var(--gold-lo);padding-top:16px}
+.steps li::before{counter-increment:s;content:counter(s,decimal-leading-zero);display:block;font:700 30px/1 var(--num);color:var(--gold);margin-bottom:12px}
+.steps b{display:block;font:700 19px/1.4 var(--disp);letter-spacing:.1em;margin-bottom:6px}
+.steps span{display:block;font-size:14.5px;color:var(--sub)}
+.mats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin-top:44px;padding:26px 28px;border:1px solid var(--line2);border-radius:3px;background:var(--panel)}
+
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 0;font:700 18px/1.5 var(--disp);letter-spacing:.08em}
+details p{max-width:46em;padding:0 0 20px 1.2em;font-size:15px;color:var(--sub)}
+
+.cta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center;margin-top:84px;padding:40px 44px;border-radius:3px;background:var(--paper);color:var(--paper-ink);
+box-shadow:inset 0 0 0 1px #fff,inset 0 0 0 3px var(--paper),inset 0 0 0 4px #c9b58a,0 24px 50px rgba(0,0,0,.45)}
+.cta h2{font-size:32px;letter-spacing:.14em}
+.cta p{margin-top:10px;max-width:30em;font-size:15px;color:#5b4d3a}
+.cta .go{margin-top:0}
+.cta .btn{background:var(--paper-ink);color:var(--gold-hi)}
+.cta .btn.line{background:none;color:var(--paper-ink);border-color:var(--paper-ink)}
+.cta a:focus-visible{outline-color:var(--paper-ink)}
+footer{margin-top:56px;padding:26px 0 48px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);letter-spacing:.06em}
+footer a{text-decoration:underline;text-underline-offset:3px}
+
+@media(max-width:900px){
+ .top{flex-wrap:wrap}
+ .top nav{order:3;width:100%;margin-left:0;gap:24px;overflow-x:auto;scrollbar-width:none}
+ .dm{margin-left:auto}
+ .hero{grid-template-columns:minmax(0,1fr);gap:48px;padding:44px 0 48px}
+ .stage{max-width:520px}
+ .incl{grid-template-columns:1fr 1fr}
+ .incl div{white-space:normal;padding:16px}
+ .incl div:nth-child(odd){border-left:0}
+ .incl div:nth-child(n+3){border-top:1px solid var(--line)}
+ .head p{margin-left:0}
+ .steps{grid-template-columns:minmax(0,1fr);gap:0}
+ .steps li{display:grid;grid-template-columns:52px minmax(0,1fr);padding:16px 0;border-top-color:var(--line)}
+ .steps li::before{grid-row:span 2;margin:4px 0 0}
+ .mats,.two,.inst,.cta{grid-template-columns:minmax(0,1fr)}
+ .pg{grid-template-columns:minmax(0,1fr)}
+ .pg .days{margin:4px 0 8px}
+}
+@media(max-width:700px){
+ .wrap{padding:0 20px}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .sec,.cta{margin-top:0}.sec{padding-top:64px}.cta{margin-top:64px;padding:30px 24px}
+ h2{font-size:32px}
+ .cta h2{font-size:25px;letter-spacing:.08em}
+ .stage{padding:0 0 70px 14px}
+ .stage .main img{aspect-ratio:1/1;object-position:12% 50%}
+ .stage .sub{left:-8px}
+ .row{grid-template-columns:minmax(0,1fr) auto}
+ .row span{grid-column:1/-1;grid-row:2}
+ .row em{font-size:26px}
+ .incl div{gap:10px;font-size:14px;letter-spacing:.04em}
+ .incl svg{width:24px;height:24px}
+ .bar span{font-size:20px}.bar b{font-size:28px}
+ .btn{padding:16px 22px;font-size:15px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header class="top">
+  <a class="brand" href="#top"><b>灰咲れいん</b><span>HAIZAKI REIN</span></a>
+  <nav aria-label="ページ内の移動"><a href="#works">作品</a><a href="#price">料金</a><a href="#flow">ご依頼の流れ</a><a href="#faq">よくある質問</a></nav>
+  <a class="dm" href="https://x.com/RebloomAsh">XのDMで相談</a>
+ </header>
+
+ <section class="hero" id="top">
+  <div>
+   <p class="eyebrow">MIX ・ MV ・ インスト制作</p>
+   <h1><span>歌ってみた</span><span>MIX・MV</span><span class="rule"></span><span class="l2">ご依頼受付中</span></h1>
+   <p class="tagline">ソロ中心・複数人も相談OK</p>
+   <div class="cards" id="heroCards"></div>
+   <div class="bar" id="heroBar"></div>
+   <div class="go" id="ctaTop"></div>
+  </div>
+  <div class="stage">
+   <div class="main"><img src="img/mv-hadaka-a.jpg" alt="裸の勇者のMV" width="1280" height="720"></div>
+   <div class="sub"><img src="img/mv-braver-title.jpg" alt="ブレイバーのMVタイトルカット" width="1280" height="632"></div>
+   <p class="cap"><b>裸の勇者</b>MIX・MV 担当</p>
+  </div>
+ </section>
+
+ <section class="incl" aria-label="MIXに含まれる作業">
+  <div><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 15v0M8 11v8M13 6v18M18 10v10M23 13v4M27 15v0"/></svg><span>ピッチ・<span class="nb">タイミング補正</span></span></div>
+  <div><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 24v-3M9 24v-7M14 24v-12M19 24v-8M24 24v-4" stroke-dasharray="2 3"/></svg>ノイズ処理</div>
+  <div><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M11 22V7l13-3v15"/><circle cx="8" cy="22" r="3"/><circle cx="21" cy="19" r="3"/></svg>ハモリ作成</div>
+  <div><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 8h22M4 15h22M4 22h22"/><circle cx="11" cy="8" r="2.4" fill="#12100d"/><circle cx="20" cy="15" r="2.4" fill="#12100d"/><circle cx="9" cy="22" r="2.4" fill="#12100d"/></svg>マスタリング</div>
+ </section>
+
+ <section class="sec" id="works">
+  <div class="head"><h2>作品</h2><span>WORKS</span><p>自分でMIX・MVまで手がけた歌ってみたです。気になる曲からYouTubeで聴けます。</p></div>
+  <div class="grid" id="worksGrid"></div>
+  <div class="inst">
+   <div>
+    <small>インスト</small>
+    <h3>ブレイバー</h3>
+    <p>本家：ラックライフ様 ／ <span class="nb">1サビ試聴（28秒）</span></p>
+   </div>
+   <a class="play" href="https://youtu.be/ItMG_-xkv70" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>YouTubeで試聴する</a>
+  </div>
+  <p class="note">サンプルMVのイラストは画像生成AIで用意したものです。ご依頼では、お持ち込みいただいたイラストを使って制作します。</p>
+ </section>
+
+ <section class="sec" id="price">
+  <div class="head"><h2>料金</h2><span>PRICE</span><p>曲の長さや人数によって変わる場合は、作業前にお見積りをお伝えします。</p></div>
+  <div id="ptable"></div>
+  <div class="two">
+   <div><h3>MIXに含まれる作業</h3><ul><li>ピッチ・タイミング補正</li><li>ノイズ処理（エアコン音・PCのファン音・リップノイズなど）</li><li>ハモリ作成（ご希望の場合）</li><li>マスタリング（YouTubeやニコニコに合わせた音圧調整）</li></ul></div>
+   <div><h3>別料金・ご相談</h3><ul><li>2人以上の合唱・コラボ</li><li>お急ぎの納品</li><li>原曲にない編曲（アレンジ）</li></ul></div>
+  </div>
+  <p class="note">※イラストの制作は行っていません。MVはお持ち込みいただいたイラストで制作します。</p>
+ </section>
+
+ <section class="sec" id="flow">
+  <div class="head"><h2>ご依頼の流れ</h2><span>FLOW</span><p>お支払い方法は、お見積りの時にご案内します。</p></div>
+  <ol class="steps">
+   <li><b>ご相談</b><span>曲名・頼みたい内容（MIX／MV／インスト）・希望の投稿日をお送りください。</span></li>
+   <li><b>お見積り</b><span>料金と納期の目安をお伝えします。相談だけなら無料です。</span></li>
+   <li><b>素材の受け渡し</b><span>ボーカル音源やイラストを、ギガファイル便などでお送りください。</span></li>
+   <li><b>制作と確認</b><span>仮データをお送りするので、気になる箇所をお知らせください。</span></li>
+   <li><b>納品</b><span>音源はWAV・MP3、MVはMP4でお渡しします。投稿まわりで分からないことがあれば気軽に聞いてください。</span></li>
+  </ol>
+  <div class="mats">
+   <div><h3>MIXでご用意いただくもの</h3><ul><li>ボーカル音源（WAV・エフェクト未加工・パート別）</li><li>オケ音源（インスト）</li><li>参考にしたい曲や雰囲気（あれば）</li></ul></div>
+   <div><h3>MVでご用意いただくもの</h3><ul><li>イラスト（1920×1080以上・使用許可のあるもの）</li><li>歌詞・クレジット情報（本家様、作詞作曲など）</li><li>完成済みの音源</li></ul></div>
+   <div><h3>インストでご用意いただくもの</h3><ul><li>曲名と本家動画のURL</li><li>キー変更の有無（＋2、−3など）</li><li>サイズ（ワンコーラス／フル）</li></ul></div>
+  </div>
+ </section>
+
+ <section class="sec" id="faq">
+  <div class="head"><h2>よくある質問</h2><span>FAQ</span></div>
+  <div id="faqList"></div>
+ </section>
+
+ <section class="cta">
+  <div>
+   <h2>ご相談はXのDMへ</h2>
+   <p>「この曲できますか？」だけでも大丈夫です。料金や納期の目安をお返事します。</p>
+  </div>
+  <div class="go" id="ctaBottom"></div>
+ </section>
+
+ <footer>灰咲れいん（はいざき れいん）　X <a href="https://x.com/RebloomAsh">@RebloomAsh</a>　YouTube <a href="https://www.youtube.com/@RebloomAsh">@RebloomAsh</a></footer>
+</div>
+
+<script>
+{
+// ここだけ書き換えれば、ページ全体の料金・作品・連絡先が変わる
+const site = {
+  x: "https://x.com/RebloomAsh",
+  coconala: "https://coconala.com/services/4598402",   // ココナラのMIXの出品（空にするとボタンを出さない）
+  youtube: "https://www.youtube.com/@RebloomAsh"
+};
+// tbd: true は確定前の案。画面に「案」の札が付く
+const prices = [
+  {name:"MIX", days:"7日ほど", rows:[
+    {name:"ワンコーラス", desc:"1番まで（1分半ほど）", yen:3000},
+    {name:"フルコーラス", desc:"1曲フルサイズ", yen:5000}]},
+  {name:"MV", days:"10日ほど", rows:[
+    {name:"簡易MV", desc:"MIXとセット限定。一枚絵に歌詞演出をつけたリリック動画", yen:3000, plus:true},
+    {name:"MVのみ", desc:"完成済みの音源とイラストからMVを制作します", yen:5000}]},
+  {name:"インスト", sub:"カラオケ音源", days:"1か月ほど", rows:[
+    {name:"ワンコーラス", desc:"バンド編成（ドラム・ベース・ギター）", yen:6000},
+    {name:"フルコーラス", desc:"1曲フルサイズ", yen:10000}]}
+];
+// 載せる作品。差し替えるときはこの3行を書き換える（img は img フォルダーの場面画像）
+const works = [
+  {id:"WgUnbV8-TLI", t:"裸の勇者", o:"Vaundy様", img:"mv-hadaka-b.jpg", w:1280, h:580},
+  {id:"EygzzgN0dhw", t:"ブレイバー", o:"ラックライフ様", img:"mv-braver-b.jpg", w:1280, h:632},
+  {id:"1CpmEzvFJNI", t:"拍手喝采歌合", o:"supercell様", img:"mv-hakushu-a.jpg", w:1280, h:572}
+];
+const [mix, mv, inst] = prices;
+const faq = [
+  ["修正は何回までできますか？", "2回まで無料です。録り直しが必要そうな箇所があれば、そのときに相談させていただきます。"],
+  ["納品までどのくらいかかりますか？", `素材がそろってから、MIXは${mix.days}、MVは${mv.days}、インストは${inst.days}が目安です。投稿したい日が決まっていれば、最初の相談時に教えてください。`],
+  ["宅録でノイズが多いのですが、大丈夫ですか？", "エアコンやPCのファン音、リップノイズなどはできる範囲で処理します。ノイズが大きめの場合は、先に音源を聴いてどこまで直せるかお伝えします。"],
+  ["インストはどんな曲でも作れますか？", "ドラム・ベース・ギター中心のバンド曲を受け付けています。オーケストラや電子音メインの曲は、対応できるか先に確認させてください。原曲の権利は本家様にあるため、歌ってみた投稿用としてお使いください（配信販売は不可）。"],
+  ["投稿するとき、クレジットは必要ですか？", "必須ではありませんが、「MIX：灰咲れいん（@RebloomAsh）」のように書いていただけるとうれしいです。"],
+  ["作った作品は実績として公開されますか？", "投稿後に、このページやXで紹介させていただく場合があります。非公開をご希望なら、ご依頼時にお知らせください。"]
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const num = n => n.toLocaleString("ja-JP");
+const $ = id => document.getElementById(id);
+
+$("heroCards").innerHTML = mix.rows.map(r => `<div class="card"><small>${esc(r.name)}</small><b>${num(r.yen)}<em>円</em></b></div>`).join("");
+$("heroBar").innerHTML = `<span>MV制作</span><i></i><b><u>＋</u>${num(mv.rows[0].yen)}<em>円</em></b><small>MIXとセットのご依頼</small>`;
+
+const buttons = withWorks => {
+  let h = `<a class="btn" href="${site.x}">XのDMで相談する</a>`;
+  if (site.coconala) h += `<a class="btn line" href="${site.coconala}">ココナラから依頼する</a>`;
+  if (withWorks) h += `<a class="more" href="#works">作品を見る</a>`;
+  return h;
+};
+$("ctaTop").innerHTML = buttons(true);
+$("ctaBottom").innerHTML = buttons(false);
+
+$("worksGrid").innerHTML = works.map(w => `<a class="w" href="https://youtu.be/${w.id}"><img src="img/${w.img}" alt="${esc(w.t)}のMV" width="${w.w}" height="${w.h}" loading="lazy"><h3>${esc(w.t)}</h3><p><b>MIX・MV</b>本家：${esc(w.o)}</p></a>`).join("");
+
+const tbd = `<small class="tbd">案</small>`;
+$("ptable").innerHTML = prices.map(g => `<div class="pg"><div><h3>${esc(g.name)}${g.sub ? `<small>${esc(g.sub)}</small>` : ""}</h3><p class="days">${g.daysTbd ? tbd : ""}納品の目安 ${esc(g.days)}</p></div><div>${
+  g.rows.map(r => `<div class="row"><b>${esc(r.name)}</b><span>${esc(r.desc)}</span><em>${r.tbd ? tbd : ""}${r.plus ? "<u>＋</u>" : ""}${num(r.yen)}<i>円</i></em></div>`).join("")
+}</div></div>`).join("");
+
+$("faqList").innerHTML = faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+}
+</script>
+</body>
+</html>
